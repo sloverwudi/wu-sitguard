@@ -1,0 +1,6 @@
+将 MediaPipe 姿态模型放这里：pose_landmarker_full.task
+
+下载地址：
+https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_full/float16/latest/pose_landmarker_full.task
+
+运行仓库根目录的 build-apk.ps1 时会自动下载缺失的模型文件。
